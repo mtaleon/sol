@@ -451,7 +451,7 @@ async function initializeAdMob() {
 }
 
 // Call after game loads and UI is rendered (background, non-blocking)
-initializeAdMob();
+// initializeAdMob();
 
 // Expose for GAME_COMPLETED handler access
 window.adMobManager = adMobManager;
