@@ -13,3 +13,4 @@ android/app/build
 *.jks
 android/keystore.properties
 android/app/release.keystore
+store/*.aab
