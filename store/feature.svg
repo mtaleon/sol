@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500">
+<rect width="1024" height="500" fill="#41566f"/>
+<text x="512" y="240" font-family="Helvetica" font-size="84" fill="white" text-anchor="middle" font-weight="bold">Octile Sudoku</text>
+<text x="512" y="320" font-family="Helvetica" font-size="36" fill="#cfe0f0" text-anchor="middle">Clean Sudoku. No interruptions.</text>
+</svg>
