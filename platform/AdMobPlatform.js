@@ -130,6 +130,7 @@ export class AdMobPlatform {
    * Hide banner ad
    */
   async hideBanner() {
+    if (!this.adsEnabled || !this.initialized) return;
     try {
       await AdMob.hideBanner();
       this._setAdSafePadding('0px');
