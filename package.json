@@ -1,10 +1,10 @@
 {
   "name": "sudoku-game",
-  "version": "1.0.0",
+  "version": "1.0.12",
   "type": "module",
   "description": "Mobile-first Sudoku PWA with Android support",
   "scripts": {
-    "build": "mkdir -p www && cp index.html app.js privacy.html config.json version.json favicon.svg icon-*.png manifest.json sw.js www/ 2>/dev/null || true && cp -r core platform platforms www/",
+    "build": "mkdir -p www && cp index.html app.js privacy.html config.json version.json favicon.svg icon-*.png manifest.json sw.js www/ 2>/dev/null || true && cp -r core platform platforms www/ && node scripts/inject-version.mjs",
     "ota": "bash scripts/make-ota-bundle.sh",
     "dev": "npm run build && python3 -m http.server 8000 --directory www",
     "play": "node platforms/console/index.js",
